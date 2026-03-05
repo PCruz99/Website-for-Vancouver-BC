@@ -1,0 +1,270 @@
+
+main
+    {display: block;
+    padding-left: 0px;
+    padding-bottom: 2em;
+    padding-right: 0px;
+    margin-left: 200px;
+    padding-left: 0px;
+    background-color: #bbf6fa;
+    height: auto; 
+    }
+header, nav, main, footer
+    { display: block;
+    }
+main h2, h3, h4, p,  ul, dl
+    {padding-left: 3em;
+    padding-right: 2em;
+    }
+body
+    {background-color: #ffffff;
+    color: #000000;
+    font-family: Verdana;
+    background-image: url(img/vanMain.jpg);
+    background-size:cover;
+    background-repeat: no-repeat;
+    }
+h1
+    {background: rgb(0,170,190);
+    background: linear-gradient(191deg, rgba(0,170,190,1) 0%, rgba(45,255,182,1) 40%, rgba(117, 214, 122) 100%);
+    height: 100px;
+    padding-top: 45px;
+    padding-left: 220px;
+    font-size: 2em;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-bottom: auto;
+    margin-top: auto;
+    border-bottom:3px #000000;
+    }
+nav
+    {font-size: 20px;
+    padding-top: 10px;
+    padding-left: 24px;
+    text-align: center;
+    font-weight: bold;
+    float: left;
+    width: 200px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    position: fixed;
+    }
+nav ul
+    {list-style-type: none;
+    padding-left: 0px;
+    }
+nav li{border: turquoise;}
+nav a:link
+	{text-decoration:none;
+	color:#ffffff; 
+	}
+nav a:visited
+	{text-decoration:none;
+	color:#1958ac; 
+	}
+nav a:hover
+	{text-decoration:none;
+	color:#0f8bf0; 
+    }
+p a:link
+	{text-decoration:none;
+	color:#ffffff; 
+	}
+p a:visited
+	{text-decoration:none;
+	color:#398d1f; 
+	}
+p a:hover
+	{text-decoration:none;
+	color:#0f8bf0; 
+    }
+footer
+    {border-top: solid 2px #221811 ;
+    background-color: #86c960;
+    font-size: 1em;
+    font-style: italic;
+    text-align: center;
+    }
+#wrapper
+    {width: 80%;
+    margin-right: auto;
+    margin-left: auto;
+    background: rgb(0,170,190);
+    background: linear-gradient(315deg, rgba(0,170,190,1) 0%, rgba(45,255,182,1) 0%, rgb(117, 214, 122) 100%);
+    min-width: 900px;
+    max-width: 1280px;
+    box-shadow:5px 5px
+    }
+h2
+    {font-family: Georgia, 'Times New Roman', Times, serif;
+    }
+#h2Home{
+    background-image: url("img/van1\ \(1\).jpg");
+    display: flex;
+    height: 400px;
+    background-size: cover;
+    }
+#h2Parks
+    {background-image: url("img/vanParks.jpg");
+    display: flex;
+    height: 400px;
+    background-size: cover;
+    }
+#h2Trans
+    {background-image: url("img/vanTrans.jpg");
+    display: flex;
+    height: 400px;
+    background-size: cover;
+    }
+#h2Gov
+    {background-image: url("img/cityhall.jpg");
+    display: flex;
+    height: 400px;
+    background-size: cover;
+    }
+#h2Pop
+    {background-image: url("img/vanPop.jpg");
+    display: flex;
+    height: 400px;
+    background-size: cover;
+    }
+#h2Report
+    {background-image: url("img/vanReport.jpg");
+    display: flex;
+    height: 400px;
+    background-size: cover;
+    }
+#h2ComCent
+    {background-image: url("img/vanCom.jpg");
+    display: flex;
+    height: 400px;
+    background-size: cover;
+    }
+#mobile 
+    {display: none;
+    }
+#desktop
+    {display: inline; 
+    }
+@media only screen and (max-width: 1024px) 
+    {body{margin: 0; background-image: none;}
+    #wrapper{width: auto;min-width: 0;padding: 0;margin: 0;box-shadow: none;}
+    header{border-bottom: 5px solid #FEF6C2;}
+    h1{margin-top: 0;margin-bottom: 1em;padding-top: 1em;padding-bottom: 1em;font-size: 2.5em;}
+    nav{float: none;width: auto;padding-top: 0;margin: 10px;font-size: 1.3em;position: relative;}
+    nav a{padding:1em;width: 8em;font-weight: bold;border-style: none;}
+    nav li{display: inline-block;}
+    nav ul{padding: 0;margin: 0;}
+    #heroroad{padding: 0;margin: 0;}
+    #heromug{padding: 0;margin: 0;}
+    #heroguitar{padding: 0;margin: 0;}
+    main{margin: 0;font-size: 90%;}
+    h3 h4{padding-left: 5px;}
+    audio{padding-left: 5px;}
+    }
+@media only screen and (max-width: 768px) {
+ 
+    h1{font-size: 2em;text-align: center;padding-left: 0;}
+    nav{margin: 0;position: relative;}
+    nav a{display: block;padding: 0.2em;width: auto;border-bottom: 1px solid #FEF6C2;}
+    nav li{display: block;}
+    main{padding-top: 1px;}
+    h2{padding-top: 0.5em;padding-left: 0.5;padding-bottom: 0;padding-right: 0;margin-right: 0.5em;}
+    #details{padding-left:0 ;padding-right: 0;}
+    #heroroad{background-image: none;height: auto;}
+    #heromug{background-image: none;height: auto;}
+    #heroguitar{background-image: none;height: auto;}
+    .floatleft{padding-left: 0.5em;padding-right: 0.5em;}
+    #mobile { display: inline; }
+    #desktop { display: none; }
+    h3 h4{padding-left: 5px;}
+    audio{padding-left: none;}
+    }
+table
+    {border-color: rgb(135, 135, 224); ; width: 60%; border-width: 1px; border-collapse: collapse;margin-bottom: 1em; margin-left: auto;margin-right: auto;
+    }
+form
+    {padding: 2em;
+    }
+label
+    {float: left;display:block;text-align: right;width: 8em;padding-right: 1em;
+    }
+input, textarea
+    {display: block;margin-top: 1em;
+    }
+#mySubmit
+    {margin-left: 9.5em;
+    }
+select
+    {display: block;margin-left: 8.5em;
+    }
+details
+    {padding-left: 5em;
+    padding-bottom: 1em;
+    color: rgb(59, 70, 165);
+    }
+main details:hover
+    {color: rgb(0, 0, 0);
+    }
+#gallery
+    {position: relative;
+    }
+#gallery a:hover span 
+    {position: absolute;
+    top: 16px; 
+    left: 320px;
+    text-align: center; 
+    opacity: 1;
+    }
+#gallery ul
+    {width: 300px;
+    list-style:none;
+    }
+#gallery li
+    {display: inline;
+    float: left;
+    padding: 10px;
+    }
+#gallery img
+    {border: none;
+    }
+#gallery a
+    {text-decoration: none;color: #eaeaea text;
+    }
+#gallery span
+    {position: absolute;
+    left: -1000px;
+    opacity: 0;
+    transition: opacity 3s ease-in-out; 
+    }
+figure
+    {position: absolute;
+    left: 280px;
+    text-align: center;
+    opacity: .25;
+    }
+audio
+    {display:inline-block;
+    padding-left: 375px;
+    
+    }
+dt
+    {font-weight: bold;
+    padding-bottom: 10px;
+    }
+dd
+    {padding-top: 10px;
+    padding-bottom: 10px;
+    }
+tr:nth-of-type(even)
+    {background-color: rgb(173, 255, 173);
+    }
+tr:nth-of-type(odd)
+    {background-color: rgb(114, 198, 253);
+    }
+th
+    {background-color: rgb(80, 117, 72);
+    color: white;
+    }
+td
+    {padding-left: 5px;
+    padding-bottom: 5px;
+    }

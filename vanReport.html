@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<title>Vancouver Report issue</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Vancouver report general issues and complaints">
+		<link rel="stylesheet" href="vancouverCSS.css">
+	</head>
+	<body>
+        <div id="wrapper">
+        <h1>City of Vancouver</h1>
+        
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="vanTrans.html">Transportation</a></li>
+                <li><a href="vanParks.html">Parks</a></li>
+                <li><a href="vanGov.html">Government</a></li>
+                <li><a href="vanPopDestinations.html">Popular Destinations</a></li>
+                <li><a href="vanComCenter.html">Community Centers</a></li>
+                <li><a href="vanReport.html">Report Issue</a></li>
+            </ul>       
+        </nav>
+        <main>
+        <div id="h2Report"></div>
+        <h2>Report Issues.</h2>
+        
+        <form   
+            method="post"
+            enctype="application/x-www-form-urlencoded"
+            action="http://webdevbasics.net/scripts/demo.php"
+            onsubmit="return validateForm()">
+            <p>Required information is marked with an asterisk (*).</p>
+            
+            <label for="myOptions">*Options:</label>
+            <select name="myOptons" required>
+                <option>animal control problem</option>
+                <option>Bylaw Violation</option>
+                <option>Garbage or Recycling Issue</option>
+                <option>General Issue</option>
+                <option>Graffiti</option>
+                <option>Pothole</option>
+                <option>Street Light Outage</option>
+                <option>Water or Sewer Problem</option>
+                <option>Snow Removal Problem</option>
+            </select>
+            <br>
+            <label for="Locations:">*Location:</label>
+            <input type="text" name="issuelocation" id="issuelocation" required>
+            <label for="Details:">*Details:</label>
+            <textarea name="myExperience" id="myExperience" rows="3" cols="50" required></textarea>
+            <label for="myEmail">*email:</label>
+            <input type="email" value="Email" name="myEmail" id="myEmail" required>
+            <input type="submit" value="Submit Issue" name="mySubmit" id="mySubmit">
+        </form>
+        <script>
+            function validateForm() {
+            if (document.forms[0].myEmail.value == "" ) {
+                alert("Please enter an e-mail address.");
+                return false;
+            } // end if
+            return true;
+            } // end function validateForm
+            </script>
+        <br>
+        
+        </main>
+        <footer>Copyright © 2020 City of Vancouver by Pierre Stanier Cruz<br><a href="mailto:pierrestanier@gmail.com">pierrestanier@gmail.com</a></footer>
+        </div>
+	</body>
+</html>
